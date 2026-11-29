@@ -19,7 +19,7 @@
             "open_issues": 599,
             "owner": "facebookresearch",
             "repo": "segment-anything",
-            "stars": 55189,
+            "stars": 55195,
             "topics": []
           },
           "first_seen": "2026-08-29T02:24:49.921Z"
@@ -40,7 +40,7 @@
             "open_issues": 310,
             "owner": "IDEA-Research",
             "repo": "Grounded-Segment-Anything",
-            "stars": 17798,
+            "stars": 17800,
             "topics": [
               "3d-whole-body-pose-estimation",
               "automatic-labeling-system",
@@ -367,7 +367,7 @@
             "open_issues": 147,
             "owner": "CASIA-LMC-Lab",
             "repo": "FastSAM",
-            "stars": 8450,
+            "stars": 8449,
             "topics": []
           },
           "first_seen": "2026-08-29T02:24:49.921Z"
@@ -388,7 +388,7 @@
             "open_issues": 119,
             "owner": "ChaoningZhang",
             "repo": "MobileSAM",
-            "stars": 5935,
+            "stars": 5937,
             "topics": []
           },
           "first_seen": "2026-08-29T02:24:49.921Z"
@@ -652,7 +652,7 @@
             "open_issues": 20,
             "owner": "ttengwang",
             "repo": "Caption-Anything",
-            "stars": 1777,
+            "stars": 1776,
             "topics": [
               "chatgpt",
               "controllable-generation",
@@ -858,7 +858,7 @@
             "open_issues": 82,
             "owner": "open-mmlab",
             "repo": "playground",
-            "stars": 1231,
+            "stars": 1232,
             "topics": [
               "mmdetection",
               "mmocr",
@@ -977,7 +977,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2025-12-13T11:02:33Z",
-            "open_issues": 114,
+            "open_issues": 116,
             "owner": "gaomingqi",
             "repo": "Track-Anything",
             "stars": 7014,
@@ -1107,7 +1107,7 @@
             "open_issues": 20,
             "owner": "bowang-lab",
             "repo": "MedSAM",
-            "stars": 4459,
+            "stars": 4460,
             "topics": []
           },
           "first_seen": "2026-08-29T02:24:49.921Z"
@@ -1244,7 +1244,7 @@
             "open_issues": 111,
             "owner": "SysCV",
             "repo": "sam-hq",
-            "stars": 4267,
+            "stars": 4268,
             "topics": [
               "high-quality",
               "sam",
@@ -1378,7 +1378,7 @@
             "open_issues": 619,
             "owner": "CompVis",
             "repo": "stable-diffusion",
-            "stars": 73615,
+            "stars": 73616,
             "topics": []
           },
           "first_seen": "2026-08-29T02:24:49.921Z"
@@ -1433,7 +1433,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:07:23.990Z",
+    "last_updated": "2026-11-29T00:46:58.974Z",
     "original_repository_info": {
       "archived": false,
       "description": "Segment-anything related awesome extensions/projects/repos.",
